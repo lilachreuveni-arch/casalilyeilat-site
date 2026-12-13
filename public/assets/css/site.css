@@ -416,3 +416,6 @@ body.avail-open{overflow:hidden}
 .avail-lead{font-size:.92rem;color:var(--muted);margin:.25rem 0 0}
 .avail-apts legend{margin-bottom:.4rem}
 .avail-alt{text-align:center;margin-top:.9rem;font-size:.9rem}
+.rev figure{margin:0}
+.rev blockquote:lang(he){font-family:var(--sans-he);font-size:1rem;font-weight:300;line-height:1.75}
+.rev{display:flex;flex-direction:column}
