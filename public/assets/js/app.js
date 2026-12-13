@@ -233,4 +233,68 @@
 
   applyLang(store('cl-lang') === 'en' ? 'en' : (doc.lang === 'en' ? 'en' : 'he'));
   syncFavs(); runFilter(); observe();
+
+  /* ---------- Availability form -> WhatsApp ---------- */
+  var av = document.getElementById('avail');
+  if (av) {
+    var form = av.querySelector('[data-avail-form]'), avOpener = null;
+    var errEl = av.querySelector('[data-avail-err]');
+    var APT = { suite: { he: 'סוויטה (Casa Lily Suite)', en: 'the Suite (Casa Lily Suite)' }, studio: { he: 'סטודיו (Casa Lily Studio)', en: 'the Studio (Casa Lily Studio)' }, both: { he: 'שתי הדירות יחד (הסוויטה והסטודיו)', en: 'both apartments together (Suite and Studio)' } };
+    function iso(d) { return d.toISOString().slice(0, 10); }
+    function fmt(v) { var p = String(v).split('-'); return p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : v; }
+    function avFocusables() { return av.querySelectorAll('button, input, a[href]'); }
+    function openAvail(e) {
+      if (e) e.preventDefault();
+      avOpener = e && e.currentTarget;
+      var apt = avOpener && avOpener.getAttribute('data-avail');
+      if (apt) { var r = form.querySelector('input[name=apt][value="' + apt + '"]'); if (r) r.checked = true; }
+      var today = new Date(); form.elements['in'].min = iso(today); form.elements['out'].min = iso(new Date(today.getTime() + 864e5));
+      errEl.hidden = true;
+      av.hidden = false; document.body.classList.add('menu-open');
+      requestAnimationFrame(function () { av.classList.add('open'); });
+      var first = form.querySelector('input[name=apt]:checked'); if (first) first.focus();
+    }
+    function closeAvail() {
+      av.classList.remove('open'); av.hidden = true; document.body.classList.remove('menu-open');
+      if (avOpener) avOpener.focus();
+    }
+    document.querySelectorAll('[data-avail]').forEach(function (b) { b.addEventListener('click', openAvail); });
+    av.querySelectorAll('[data-avail-close]').forEach(function (b) { b.addEventListener('click', closeAvail); });
+    av.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { closeAvail(); return; }
+      if (e.key === 'Tab') {
+        var f = avFocusables(), a = f[0], z = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+        else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+      }
+    });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var l = lang(), f = form.elements;
+      var apt = (form.querySelector('input[name=apt]:checked') || {}).value || 'suite';
+      var din = f['in'].value, dout = f['out'].value, ad = parseInt(f['adults'].value, 10) || 0, kids = parseInt(f['kids'].value, 10) || 0;
+      var err = '';
+      if (!din || !dout) err = l === 'en' ? 'Please choose check-in and check-out dates.' : 'נא לבחור תאריך הגעה ותאריך עזיבה.';
+      else if (dout <= din) err = l === 'en' ? 'The check-out date must be after the check-in date.' : 'תאריך העזיבה צריך להיות אחרי תאריך ההגעה.';
+      else if (ad < 1) err = l === 'en' ? 'Please enter at least one adult.' : 'נא לציין לפחות מבוגר אחד.';
+      if (err) { errEl.textContent = err; errEl.hidden = false; return; }
+      errEl.hidden = true;
+      var msg = l === 'en'
+        ? 'Hi Lilach, I found Casa Lily through the website and would love to check availability for ' + APT[apt].en + '.\nCheck-in: ' + fmt(din) + '\nCheck-out: ' + fmt(dout) + '\nAdults: ' + ad + '\nChildren: ' + kids
+        : 'היי לילך, הגעתי דרך האתר של Casa Lily ואשמח לבדוק זמינות ל' + APT[apt].he + '.\nתאריך הגעה: ' + fmt(din) + '\nתאריך עזיבה: ' + fmt(dout) + '\nמבוגרים: ' + ad + '\nילדים: ' + kids;
+      window.open('https://wa.me/972544332653?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+      closeAvail();
+    });
+  }
+
+  /* ---------- Reviews carousel buttons ---------- */
+  document.querySelectorAll('[data-carousel]').forEach(function (wrap) {
+    var track = wrap.querySelector('.rev-track');
+    wrap.querySelectorAll('[data-dir]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var dir = parseInt(b.getAttribute('data-dir'), 10) * (doc.dir === 'rtl' ? -1 : 1);
+        track.scrollBy({ left: dir * track.clientWidth * 0.85, behavior: 'smooth' });
+      });
+    });
+  });
 })();

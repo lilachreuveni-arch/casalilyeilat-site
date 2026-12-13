@@ -1,0 +1,12 @@
+{
+  "_readme": "דירוגים וביקורות אורחים. ratings: הציון והמספר כפי שמופיעים בפלטפורמה, עם asOf = התאריך שבו נבדקו. reviews: רק ביקורות אמיתיות, בניסוח המקורי. apt = suite / studio. platform = Booking.com / Airbnb. rating = הציון המקורי באותו סולם (Booking מתוך 10, Airbnb מתוך 5). excerpt = true אם מוצג רק קטע. ביקורת בלי טקסט לא תוצג.",
+  "ratings": {
+    "suite": [
+      { "platform": "Airbnb", "score": 4.88, "scale": 5, "count": 16, "asOf": "2026-12-13", "url": "https://www.airbnb.com/rooms/1482637663332494522#reviews" }
+    ],
+    "studio": [
+      { "platform": "Airbnb", "score": 4.88, "scale": 5, "count": 24, "asOf": "2026-12-13", "url": "https://www.airbnb.com/rooms/1693678403028000156#reviews" }
+    ]
+  },
+  "reviews": []
+}

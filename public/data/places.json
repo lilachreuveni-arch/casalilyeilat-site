@@ -130,8 +130,8 @@
         "en": "Fortuna"
       },
       "type": {
-        "he": "מסעדה",
-        "en": "Restaurant"
+        "he": "מסעדה איטלקית",
+        "en": "Italian restaurant"
       },
       "description": {
         "he": "אחת ההמלצות ברשימת המקומות שלנו לארוחה באילת.",
@@ -149,7 +149,7 @@
         "he": "",
         "en": ""
       },
-      "navQuery": "Fortuna Eilat",
+      "navQuery": "פורטונה אלמוגים 15 אילת",
       "address": "",
       "website": "",
       "bookingUrl": "",
@@ -348,7 +348,7 @@
       "category": "coffee",
       "name": {
         "he": "פיני לק",
-        "en": "Pini Lak"
+        "en": "Pini Lek"
       },
       "type": {
         "he": "גלידה ומתוקים",
@@ -650,7 +650,7 @@
     },
     {
       "id": "indigo-beach",
-      "published": true,
+      "published": false,
       "category": "nightlife",
       "name": {
         "he": "Indigo Beach",
