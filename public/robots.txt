@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /suite/guest/
+Disallow: /studio/guest/
+Sitemap: https://casalilyeilat.com/sitemap.xml

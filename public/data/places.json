@@ -1,0 +1,800 @@
+{
+  "_readme": "קובץ ההמלצות של מדריך Eilat by Lily. כל מקום הוא אובייקט ברשימת places. כדי להסתיר מקום בלי למחוק אותו: published=false. שדות ריקים (\"\") פשוט לא יוצגו באתר. ראו את המסמך 'הוראות עדכון תוכן' לפירוט מלא.",
+  "tags": {
+    "couples": {
+      "he": "מתאים לזוגות",
+      "en": "Great for couples"
+    },
+    "kids": {
+      "he": "עם ילדים",
+      "en": "Family friendly"
+    },
+    "friends": {
+      "he": "עם חברים",
+      "en": "With friends"
+    },
+    "sea": {
+      "he": "ליד הים",
+      "en": "By the sea"
+    },
+    "reserve": {
+      "he": "מומלץ להזמין מראש",
+      "en": "Book ahead"
+    },
+    "nature": {
+      "he": "טבע",
+      "en": "Nature"
+    },
+    "evening": {
+      "he": "ערב",
+      "en": "Evening"
+    },
+    "sweet": {
+      "he": "מתוקים",
+      "en": "Sweets"
+    },
+    "snorkel": {
+      "he": "שנורקלינג",
+      "en": "Snorkeling"
+    },
+    "nearby": {
+      "he": "קרוב לדירות",
+      "en": "Close to Casa Lily"
+    }
+  },
+  "places": [
+    {
+      "id": "pedro",
+      "published": true,
+      "category": "food",
+      "name": {
+        "he": "פדרו",
+        "en": "Pedro"
+      },
+      "type": {
+        "he": "מסעדת ערב",
+        "en": "Dinner"
+      },
+      "description": {
+        "he": "אופציה לערב של אוכל טוב ואווירה נעימה. מסעדת שוק ובר יין בגינה שקטה באחת השכונות הוותיקות של אילת.",
+        "en": "Good food and a lovely atmosphere for an evening out. A market restaurant and wine bar set in a quiet garden in one of Eilat's older neighborhoods."
+      },
+      "suitedFor": {
+        "he": "בילוי זוגי וארוחת ערב עם חברים",
+        "en": "A date night or dinner with friends"
+      },
+      "tags": [
+        "couples",
+        "friends",
+        "evening"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "Pedro Eilat",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "pastory",
+      "published": true,
+      "category": "food",
+      "name": {
+        "he": "פסטורי",
+        "en": "Pastory"
+      },
+      "type": {
+        "he": "איטלקי",
+        "en": "Italian"
+      },
+      "description": {
+        "he": "מסעדה איטלקית למי שמתחשק לו ערב באווירה ים-תיכונית, עם פסטות בעבודת יד ופירות ים.",
+        "en": "An Italian restaurant for a Mediterranean-style evening, with handmade pasta and seafood."
+      },
+      "suitedFor": {
+        "he": "זוגות ומשפחות",
+        "en": "Couples and families"
+      },
+      "tags": [
+        "couples",
+        "kids",
+        "evening"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "Pastory Eilat",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "fortuna",
+      "published": true,
+      "category": "food",
+      "name": {
+        "he": "פורטונה",
+        "en": "Fortuna"
+      },
+      "type": {
+        "he": "מסעדה",
+        "en": "Restaurant"
+      },
+      "description": {
+        "he": "אחת ההמלצות ברשימת המקומות שלנו לארוחה באילת.",
+        "en": "One of our favourite places for a meal in Eilat."
+      },
+      "suitedFor": {
+        "he": "",
+        "en": ""
+      },
+      "tags": [
+        "evening"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "Fortuna Eilat",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "ginger",
+      "published": true,
+      "category": "food",
+      "name": {
+        "he": "ג'ינג'ר",
+        "en": "Ginger"
+      },
+      "type": {
+        "he": "אסייתי",
+        "en": "Asian"
+      },
+      "description": {
+        "he": "אפשרות לארוחה בסגנון אסייתי ולבילוי ערב.",
+        "en": "Asian-style food for a relaxed evening out."
+      },
+      "suitedFor": {
+        "he": "ערב בחוץ",
+        "en": "An evening out"
+      },
+      "tags": [
+        "couples",
+        "friends",
+        "evening"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "Ginger Eilat",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "thai-story",
+      "published": true,
+      "category": "food",
+      "name": {
+        "he": "טאי סטורי",
+        "en": "Thai Story"
+      },
+      "type": {
+        "he": "תאילנדי",
+        "en": "Thai"
+      },
+      "description": {
+        "he": "לחובבי המטבח התאילנדי והטעמים האסייתיים.",
+        "en": "For lovers of Thai cooking and Asian flavours."
+      },
+      "suitedFor": {
+        "he": "חובבי אוכל אסייתי",
+        "en": "Asian food lovers"
+      },
+      "tags": [
+        "couples",
+        "friends"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "Thai Story Eilat",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "thai-corner",
+      "published": true,
+      "category": "food",
+      "name": {
+        "he": "הפינה התאילנדית",
+        "en": "The Thai Corner"
+      },
+      "type": {
+        "he": "תאילנדי",
+        "en": "Thai"
+      },
+      "description": {
+        "he": "אפשרות נוספת למי שמתחשק לו אוכל תאילנדי.",
+        "en": "Another good option when you're craving Thai food."
+      },
+      "suitedFor": {
+        "he": "חובבי אוכל תאילנדי",
+        "en": "Thai food lovers"
+      },
+      "tags": [
+        "friends"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "הפינה התאילנדית אילת",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "boulevard",
+      "published": true,
+      "category": "coffee",
+      "name": {
+        "he": "Boulevard",
+        "en": "Boulevard"
+      },
+      "type": {
+        "he": "קפה",
+        "en": "Café"
+      },
+      "description": {
+        "he": "מקום ברשימת ההמלצות שלנו לקפה ובילוי.",
+        "en": "On our list for coffee and time out."
+      },
+      "suitedFor": {
+        "he": "",
+        "en": ""
+      },
+      "tags": [],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "Boulevard Eilat",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "barbiche",
+      "published": false,
+      "category": "coffee",
+      "name": {
+        "he": "ברביץ'",
+        "en": "Barbich"
+      },
+      "type": {
+        "he": "",
+        "en": ""
+      },
+      "description": {
+        "he": "מקום נוסף ברשימת ההמלצות שלנו.",
+        "en": "Another place on our list."
+      },
+      "suitedFor": {
+        "he": "",
+        "en": ""
+      },
+      "tags": [],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "ברביץ' אילת",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "pini-lak",
+      "published": true,
+      "category": "coffee",
+      "name": {
+        "he": "פיני לק",
+        "en": "Pini Lak"
+      },
+      "type": {
+        "he": "גלידה ומתוקים",
+        "en": "Ice cream & sweets"
+      },
+      "description": {
+        "he": "כשמתחשק משהו מתוק במהלך החופשה.",
+        "en": "For when you need something sweet on holiday."
+      },
+      "suitedFor": {
+        "he": "כל המשפחה",
+        "en": "The whole family"
+      },
+      "tags": [
+        "sweet",
+        "kids",
+        "couples"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "פיני לק אילת",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "dekel-beach",
+      "published": true,
+      "category": "beaches",
+      "name": {
+        "he": "חוף הדקל",
+        "en": "Dekel Beach"
+      },
+      "type": {
+        "he": "חוף",
+        "en": "Beach"
+      },
+      "description": {
+        "he": "אפשרות ליום של ים, שמש ורוגע.",
+        "en": "For a day of sea, sun and calm."
+      },
+      "suitedFor": {
+        "he": "יום ים רגוע",
+        "en": "A relaxed beach day"
+      },
+      "tags": [
+        "sea",
+        "couples"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "חוף הדקל אילת",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "herods-beach",
+      "published": true,
+      "category": "beaches",
+      "name": {
+        "he": "חוף הרודס",
+        "en": "Herods Beach"
+      },
+      "type": {
+        "he": "חוף",
+        "en": "Beach"
+      },
+      "description": {
+        "he": "חוף באזור המלונות הצפוני, למי שאוהב את אווירת הריזורט.",
+        "en": "A beach in the northern hotel area, for those who love a resort vibe."
+      },
+      "suitedFor": {
+        "he": "אוהבי אווירת ריזורט",
+        "en": "Resort-style beach lovers"
+      },
+      "tags": [
+        "sea",
+        "couples"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "חוף הרודס אילת",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "coral-beach",
+      "published": true,
+      "category": "beaches",
+      "name": {
+        "he": "שמורת חוף האלמוגים",
+        "en": "Coral Beach Nature Reserve"
+      },
+      "type": {
+        "he": "שמורת טבע ימית",
+        "en": "Marine nature reserve"
+      },
+      "description": {
+        "he": "מקום לגלות בו את העולם התת-ימי של הים האדום. שמורה בניהול רשות הטבע והגנים. מידע עדכני על כניסה ושעות באתר הרשות.",
+        "en": "Discover the underwater world of the Red Sea. The reserve is managed by the Israel Nature and Parks Authority; check their website for current entry details."
+      },
+      "suitedFor": {
+        "he": "חובבי שנורקלינג וטבע",
+        "en": "Snorkelers and nature lovers"
+      },
+      "tags": [
+        "sea",
+        "snorkel",
+        "nature"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "שמורת חוף האלמוגים אילת",
+      "address": "",
+      "website": "https://www.parks.org.il/",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "princess-beach",
+      "published": false,
+      "category": "beaches",
+      "name": {
+        "he": "חוף הנסיכה",
+        "en": "Princess Beach"
+      },
+      "type": {
+        "he": "חוף",
+        "en": "Beach"
+      },
+      "description": {
+        "he": "חוף באזור הדרומי של אילת, מול נוף הרים וים.",
+        "en": "A beach in southern Eilat, facing the mountains and the sea."
+      },
+      "suitedFor": {
+        "he": "",
+        "en": ""
+      },
+      "tags": [
+        "sea"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "חוף הנסיכה אילת",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "red-canyon",
+      "published": true,
+      "category": "explore",
+      "name": {
+        "he": "הקניון האדום",
+        "en": "The Red Canyon"
+      },
+      "type": {
+        "he": "טיול מדברי",
+        "en": "Desert hike"
+      },
+      "description": {
+        "he": "טיול מדברי בין תצורות סלע מרשימות וצבעים אדומים. חוויה למי שרוצה להכיר את אילת גם מעבר לים ולקניות. לפני היציאה כדאי לבדוק תחזית ואזהרות שיטפונות, ולהצטייד במים.",
+        "en": "A desert walk among striking rock formations and red hues, for anyone who wants to see Eilat beyond the beach and the shops. Before you go, check the forecast and flood warnings, and bring plenty of water."
+      },
+      "suitedFor": {
+        "he": "חובבי טבע; עם ילדים בהתאם לגילם ולתנאי המסלול",
+        "en": "Nature lovers; with kids depending on their age and trail conditions"
+      },
+      "tags": [
+        "nature",
+        "couples",
+        "kids"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "הקניון האדום אילת חניון",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "terminal-park",
+      "published": true,
+      "category": "explore",
+      "name": {
+        "he": "פארק הטרמינל",
+        "en": "Terminal Park"
+      },
+      "type": {
+        "he": "פארק עירוני",
+        "en": "City park"
+      },
+      "description": {
+        "he": "מרחב בילוי עירוני באזור שדה התעופה הישן, בקרבת Casa Lily.",
+        "en": "An urban leisure space on the site of the old airport, close to Casa Lily."
+      },
+      "suitedFor": {
+        "he": "משפחות וזמן פנוי בעיר",
+        "en": "Families and easy time in town"
+      },
+      "tags": [
+        "kids",
+        "nearby"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "פארק הטרמינל אילת",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "mankis",
+      "published": true,
+      "category": "nightlife",
+      "name": {
+        "he": "Mankis",
+        "en": "Mankis"
+      },
+      "type": {
+        "he": "בילוי ערב",
+        "en": "Night out"
+      },
+      "description": {
+        "he": "אפשרות לבילוי ערב באילת.",
+        "en": "An option for an evening out in Eilat."
+      },
+      "suitedFor": {
+        "he": "",
+        "en": ""
+      },
+      "tags": [
+        "evening",
+        "friends"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "Mankis Eilat",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "indigo-beach",
+      "published": true,
+      "category": "nightlife",
+      "name": {
+        "he": "Indigo Beach",
+        "en": "Indigo Beach"
+      },
+      "type": {
+        "he": "בילוי באווירת חוף",
+        "en": "Beach-side evening"
+      },
+      "description": {
+        "he": "אפשרות לבילוי באווירת חוף.",
+        "en": "An evening with a beach-side atmosphere."
+      },
+      "suitedFor": {
+        "he": "",
+        "en": ""
+      },
+      "tags": [
+        "sea",
+        "evening",
+        "friends"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "Indigo Beach Eilat",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "big-eilat",
+      "published": true,
+      "category": "shopping",
+      "name": {
+        "he": "BIG אילת",
+        "en": "BIG Eilat"
+      },
+      "type": {
+        "he": "מתחם קניות פתוח",
+        "en": "Open-air shopping centre"
+      },
+      "description": {
+        "he": "מתחם קניות פתוח.",
+        "en": "An open-air shopping centre."
+      },
+      "suitedFor": {
+        "he": "",
+        "en": ""
+      },
+      "tags": [],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "BIG אילת",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "ice-mall",
+      "published": true,
+      "category": "shopping",
+      "name": {
+        "he": "אייס מול",
+        "en": "Ice Mall"
+      },
+      "type": {
+        "he": "מרכז קניות ובילוי",
+        "en": "Shopping & leisure centre"
+      },
+      "description": {
+        "he": "מרכז קניות ובילוי.",
+        "en": "A shopping and leisure centre."
+      },
+      "suitedFor": {
+        "he": "משפחות",
+        "en": "Families"
+      },
+      "tags": [
+        "kids"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "Ice Mall Eilat",
+      "address": "",
+      "website": "https://icemalleilat.co.il/",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "mall-hayam",
+      "published": true,
+      "category": "shopping",
+      "name": {
+        "he": "מול הים",
+        "en": "Mall Hayam"
+      },
+      "type": {
+        "he": "מרכז קניות",
+        "en": "Shopping centre"
+      },
+      "description": {
+        "he": "מרכז קניות באזור הטיילת.",
+        "en": "A shopping centre near the promenade."
+      },
+      "suitedFor": {
+        "he": "",
+        "en": ""
+      },
+      "tags": [
+        "sea"
+      ],
+      "image": "",
+      "imageAlt": {
+        "he": "",
+        "en": ""
+      },
+      "navQuery": "מול הים אילת",
+      "address": "",
+      "website": "",
+      "bookingUrl": "",
+      "hours": {
+        "he": "",
+        "en": ""
+      }
+    }
+  ]
+}

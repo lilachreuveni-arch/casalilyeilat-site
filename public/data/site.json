@@ -1,0 +1,205 @@
+{
+  "_readme": "תמונות כלליות של האתר. כדי להוסיף תמונה: מעלים את הקובץ לתיקייה images/ המתאימה וכותבים כאן את הנתיב (למשל images/suite/01.jpg). רשימה ריקה = יוצגה הודעה שהתמונות יעלו בקרוב.",
+  "heroImage": {
+    "src": "images/studio/01-studio-view.jpg",
+    "focus": "50% 38%",
+    "focusMobile": "38% 50%",
+    "alt": {
+      "he": "Casa Lily Studio: מיטה זוגית, פינת אוכל וחלונות עם נוף להרי אילת",
+      "en": "Casa Lily Studio: a double bed, a dining corner and windows facing the Eilat mountains"
+    }
+  },
+  "categoryImages": {
+    "food": "",
+    "coffee": "",
+    "beaches": "",
+    "explore": "",
+    "family": "",
+    "nightlife": "",
+    "shopping": "",
+    "stay": "images/suite/01-living.jpg",
+    "essentials": ""
+  },
+  "galleries": {
+    "suite": [
+      {
+        "src": "images/suite/01-living.jpg",
+        "alt": {
+          "he": "הסלון, פינת האוכל והמרפסת",
+          "en": "Living room, dining area and balcony"
+        }
+      },
+      {
+        "src": "images/suite/02-kitchen.jpg",
+        "alt": {
+          "he": "המטבח המאובזר",
+          "en": "The equipped kitchen"
+        }
+      },
+      {
+        "src": "images/suite/03-dining.jpg",
+        "alt": {
+          "he": "פינת האוכל",
+          "en": "The dining table"
+        }
+      },
+      {
+        "src": "images/suite/04-bedroom.jpg",
+        "alt": {
+          "he": "חדר השינה הראשי",
+          "en": "The master bedroom"
+        }
+      },
+      {
+        "src": "images/suite/05-bedroom-detail.jpg",
+        "alt": {
+          "he": "חדר השינה הראשי",
+          "en": "The master bedroom"
+        }
+      },
+      {
+        "src": "images/suite/06-second-bedroom.jpg",
+        "alt": {
+          "he": "חדר השינה השני",
+          "en": "The second bedroom"
+        }
+      },
+      {
+        "src": "images/suite/07-bedroom-bath.jpg",
+        "alt": {
+          "he": "חדר שינה עם חדר רחצה צמוד",
+          "en": "Bedroom with en-suite bathroom"
+        }
+      },
+      {
+        "src": "images/suite/08-hallway.jpg",
+        "alt": {
+          "he": "המסדרון",
+          "en": "The hallway"
+        }
+      },
+      {
+        "src": "images/suite/09-master-shower.jpg",
+        "alt": {
+          "he": "המקלחת בחדר הרחצה",
+          "en": "The shower"
+        }
+      },
+      {
+        "src": "images/suite/10-bathroom.jpg",
+        "alt": {
+          "he": "חדר רחצה",
+          "en": "Bathroom"
+        }
+      },
+      {
+        "src": "images/suite/11-bath.jpg",
+        "alt": {
+          "he": "חדר הרחצה עם אמבטיה",
+          "en": "Bathroom with bathtub"
+        }
+      },
+      {
+        "src": "images/suite/12-sink.jpg",
+        "alt": {
+          "he": "הכיור",
+          "en": "The washbasin"
+        }
+      },
+      {
+        "src": "images/suite/13-entry.jpg",
+        "alt": {
+          "he": "פינת הכניסה",
+          "en": "The entry corner"
+        }
+      }
+    ],
+    "studio": [
+      {
+        "src": "images/studio/01-studio-view.jpg",
+        "alt": {
+          "he": "הסטודיו, עם נוף להרי אילת",
+          "en": "The Studio, with a view of the Eilat mountains"
+        }
+      },
+      {
+        "src": "images/studio/02-studio-space.jpg",
+        "alt": {
+          "he": "חלל הסטודיו: פינת ישיבה, מיטה זוגית וחלון",
+          "en": "The Studio space: lounge, double bed and window"
+        }
+      },
+      {
+        "src": "images/studio/03-bed.jpg",
+        "alt": {
+          "he": "המיטה הזוגית",
+          "en": "The double bed"
+        }
+      },
+      {
+        "src": "images/studio/04-window.jpg",
+        "alt": {
+          "he": "מבט מהמיטה אל החלון",
+          "en": "View from the bed to the window"
+        }
+      },
+      {
+        "src": "images/studio/05-kitchen.jpg",
+        "alt": {
+          "he": "המטבח",
+          "en": "The kitchen"
+        }
+      },
+      {
+        "src": "images/studio/06-coffee.jpg",
+        "alt": {
+          "he": "קומקום, טוסטר ומכונת קפה",
+          "en": "Kettle, toaster and coffee machine"
+        }
+      },
+      {
+        "src": "images/studio/07-dining.jpg",
+        "alt": {
+          "he": "פינת האוכל",
+          "en": "The dining corner"
+        }
+      },
+      {
+        "src": "images/studio/08-bathroom.jpg",
+        "alt": {
+          "he": "חדר הרחצה",
+          "en": "The bathroom"
+        }
+      },
+      {
+        "src": "images/studio/09-shower.jpg",
+        "alt": {
+          "he": "המקלחת",
+          "en": "The shower"
+        }
+      },
+      {
+        "src": "images/studio/10-sink.jpg",
+        "alt": {
+          "he": "הכיור",
+          "en": "The washbasin"
+        }
+      },
+      {
+        "src": "images/studio/11-amenities.jpg",
+        "alt": {
+          "he": "מדף המקלחת",
+          "en": "The shower niche"
+        }
+      },
+      {
+        "src": "images/studio/12-wardrobe.jpg",
+        "alt": {
+          "he": "פינת ארון עם מגבות וחלוק",
+          "en": "Wardrobe nook with towels and robe"
+        }
+      }
+    ]
+  },
+  "_readme_hero": "heroImage: תמונת השער בדף הבית. focus = נקודת המיקוד במחשב, focusMobile = בנייד (אחוז אופקי ואחוז אנכי). guideHeroImage: תמונת השער של מדריך אילת (רק צילום אמיתי עם רישיון לשימוש מסחרי). credit = קרדיט לצלם, אם הרישיון דורש."
+}
